@@ -10,7 +10,7 @@ claude plugin add /chemin/vers/nakama-boond-plugin
 
 Ou depuis un repo Git :
 ```bash
-claude plugin add https://github.com/nakam-esn/boond-report-plugin
+claude plugin add https://github.com/nakama-esn/boond-report-plugin
 ```
 
 A l'installation, Claude Code demandera 3 identifiants BoondManager :
