@@ -1,5 +1,5 @@
 {
-  "name": "report-boond-plugin",
+  "name": "boond-report-plugin",
   "description": "Plugin Nakama Tech — Rapports dirigeant depuis BoondManager. Genere des dashboards financiers (CA, marge, intercontrat, staffing, pipeline) avec graphiques.",
   "version": "1.0.0",
   "author": {

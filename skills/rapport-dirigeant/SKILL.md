@@ -9,7 +9,7 @@ Genere un rapport financier complet pour le dirigeant d'ESN en interrogeant Boon
 
 ## Usage
 ```
-/report-boond-plugin:rapport-dirigeant 2026-01-01 2026-03-31
+/boond-report-plugin:rapport-dirigeant 2026-01-01 2026-03-31
 ```
 Arguments : date_debut date_fin (format YYYY-MM-DD). Si omis, utiliser le trimestre en cours.
 
