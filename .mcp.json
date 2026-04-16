@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "boondmanager": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "boondmanager-mcp-server"],
+      "env": {
+        "BOOND_CLIENT_TOKEN": "${user_config.boond_client_token}",
+        "BOOND_CLIENT_KEY": "${user_config.boond_client_key}",
+        "BOOND_USER_TOKEN": "${user_config.boond_user_token}"
+      }
+    }
+  }
+}

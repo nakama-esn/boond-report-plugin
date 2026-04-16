@@ -1,0 +1,22 @@
+{
+  "name": "report-boond-plugin",
+  "description": "Plugin Nakama Tech — Rapports dirigeant depuis BoondManager. Genere des dashboards financiers (CA, marge, intercontrat, staffing, pipeline) avec graphiques.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nakama Tech"
+  },
+  "userConfig": {
+    "boond_client_token": {
+      "description": "BoondManager Client Token (dans Administration > Dashboard)",
+      "sensitive": true
+    },
+    "boond_client_key": {
+      "description": "BoondManager Client Key (dans Administration > Dashboard)",
+      "sensitive": true
+    },
+    "boond_user_token": {
+      "description": "BoondManager User Token (dans Parametres > Securite)",
+      "sensitive": true
+    }
+  }
+}
